@@ -22,3 +22,14 @@ test("shutter rejects invalid, zero and negative values", () => {
 test("escapeText encodes HTML-sensitive characters", () => {
   assert.equal(escapeText("<img src=\"x\" onerror='x'>&"),"&lt;img src=&quot;x&quot; onerror=&#39;x&#39;&gt;&amp;");
 });
+
+import { filterSupportedFiles } from "../exif-utils.js";
+test("filterSupportedFiles keeps supported files and skips other types", () => {
+  const files = [
+    {name:"one.jpg",type:"image/jpeg"},
+    {name:"two.heic",type:""},
+    {name:"notes.pdf",type:"application/pdf"}
+  ];
+  assert.deepEqual(filterSupportedFiles(files).map(file=>file.name),["one.jpg","two.heic"]);
+  assert.deepEqual(filterSupportedFiles(null),[]);
+});
