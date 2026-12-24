@@ -23,3 +23,7 @@ export function shutter(value) {
 export function escapeText(value) {
   return String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 }
+
+export function filterSupportedFiles(files) {
+  return Array.from(files || []).filter(file => Boolean(formatOf(file)));
+}
