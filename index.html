@@ -23,7 +23,7 @@ const $=x=>document.getElementById(x);let src=null,fileName='image.jpg',selected
    {id:"front",label:"Front / TrueDepth",f:2.69,e:23,a:1.9,mp:12}
   ],
   "iPhone 16 Pro":[
-   {id:"main",label:"Fusion Main · 1×",f:6.765,e:24,a:1.78,mp:48},
+   {id:"main",label:"Main Camera · 1× · 26mm equivalent",f:6.765,e:24,a:1.78,mp:48},
    {id:"ultra",label:"Ultra Wide · 0.5×",f:2.22,e:13,a:2.2,mp:48},
    {id:"tele2",label:"2× crop from Main",f:6.765,e:48,a:1.78,mp:12},
    {id:"tele5",label:"Tetraprism Telephoto · 5×",f:15.66,e:120,a:2.8,mp:12},
@@ -43,7 +43,7 @@ const $=x=>document.getElementById(x);let src=null,fileName='image.jpg',selected
   ],
   "iPhone 17":[
    {id:"main",label:"Fusion Main · 1×",f:6,e:26,a:1.6,mp:48},
-   {id:"ultra",label:"Fusion Ultra Wide · 0.5×",f:2.2,e:13,a:2.2,mp:48},
+   {id:"ultra",label:"Ultra Wide Camera · 0.5× · 13mm equivalent",f:2.2,e:13,a:2.2,mp:48},
    {id:"tele2",label:"2× crop from Main",f:6,e:52,a:1.6,mp:12},
    {id:"front",label:"Center Stage front camera",f:2.7,e:20,a:1.9,mp:18}
   ],
@@ -53,20 +53,18 @@ const $=x=>document.getElementById(x);let src=null,fileName='image.jpg',selected
    {id:"front",label:"Front camera",f:2.7,e:20,a:1.9,mp:18}
   ],
   "iPhone 17 Pro":[
-   {id:"main",label:"Fusion Main · 1×",f:6.8,e:24,a:1.78,mp:48},
-   {id:"ultra",label:"Fusion Ultra Wide · 0.5×",f:2.2,e:13,a:2.2,mp:48},
-   {id:"tele2",label:"2× crop from Main",f:6.8,e:48,a:1.78,mp:12},
-   {id:"tele4",label:"Fusion Telephoto · 4×",f:17,e:100,a:2.8,mp:48},
-   {id:"tele8",label:"8× optical-quality crop",f:17,e:200,a:2.8,mp:12},
-   {id:"front",label:"Center Stage front camera",f:2.7,e:20,a:1.9,mp:18}
+   {id:"main",label:"Main Camera · 1× · 24mm equivalent",f:6.8,e:24,a:1.78,mp:48},
+   {id:"main2",label:"Main Camera · 2× optical-quality crop · 48mm equivalent",f:6.8,e:48,a:1.78,mp:12},
+   {id:"ultra",label:"Ultra Wide Camera · 0.5× · 13mm equivalent",f:2.2,e:13,a:2.2,mp:48},
+   {id:"tele4",label:"Telephoto Camera · 4× · 100mm equivalent",f:17,e:100,a:2.8,mp:48},
+   {id:"tele8",label:"Telephoto Camera · 8× optical-quality crop · 200mm equivalent",f:17,e:200,a:2.8,mp:12}
   ],
   "iPhone 17 Pro Max":[
-   {id:"main",label:"Fusion Main · 1×",f:6.8,e:24,a:1.78,mp:48},
-   {id:"ultra",label:"Fusion Ultra Wide · 0.5×",f:2.2,e:13,a:2.2,mp:48},
-   {id:"tele2",label:"2× crop from Main",f:6.8,e:48,a:1.78,mp:12},
-   {id:"tele4",label:"Fusion Telephoto · 4×",f:17,e:100,a:2.8,mp:48},
-   {id:"tele8",label:"8× optical-quality crop",f:17,e:200,a:2.8,mp:12},
-   {id:"front",label:"Center Stage front camera",f:2.7,e:20,a:1.9,mp:18}
+   {id:"main",label:"Main Camera · 1× · 24mm equivalent",f:6.8,e:24,a:1.78,mp:48},
+   {id:"main2",label:"Main Camera · 2× optical-quality crop · 48mm equivalent",f:6.8,e:48,a:1.78,mp:12},
+   {id:"ultra",label:"Ultra Wide Camera · 0.5× · 13mm equivalent",f:2.2,e:13,a:2.2,mp:48},
+   {id:"tele4",label:"Telephoto Camera · 4× · 100mm equivalent",f:17,e:100,a:2.8,mp:48},
+   {id:"tele8",label:"Telephoto Camera · 8× optical-quality crop · 200mm equivalent",f:17,e:200,a:2.8,mp:12}
   ],
   "iPhone 17e":[
    {id:"main",label:"Fusion Main · 1×",f:6,e:26,a:1.6,mp:48},
@@ -74,18 +72,24 @@ const $=x=>document.getElementById(x);let src=null,fileName='image.jpg',selected
    {id:"front",label:"Front camera",f:2.7,e:23,a:1.9,mp:12}
   ],
   "iPhone 18 Pro":[
-   {id:"main",label:"Fusion Main · 1×",f:6.8,e:24,a:1.48,mp:48},
-   {id:"main2",label:"Fusion Main · 2× crop",f:6.8,e:48,a:1.8,mp:12},
-   {id:"ultra",label:"Fusion Ultra Wide · 0.5×",f:2.2,e:13,a:2.2,mp:48},
-   {id:"tele4",label:"Fusion Telephoto · 4×",f:17,e:100,a:2.8,mp:48},
-   {id:"tele8",label:"8× optical-quality crop",f:17,e:200,a:2.8,mp:12}
+   {id:"main148",label:"Variable Aperture Main · 1× · 24mm · f/1.48",f:6.8,e:24,a:1.48,mp:48},
+   {id:"main18",label:"Variable Aperture Main · 1× · 24mm · f/1.8",f:6.8,e:24,a:1.8,mp:48},
+   {id:"main28",label:"Variable Aperture Main · 1× · 24mm · f/2.8",f:6.8,e:24,a:2.8,mp:48},
+   {id:"main40",label:"Variable Aperture Main · 1× · 24mm · f/4.0",f:6.8,e:24,a:4,mp:48},
+   {id:"main2",label:"Main Camera · 2× optical-quality crop · 48mm equivalent",f:6.8,e:48,a:1.48,mp:12},
+   {id:"ultra",label:"Ultra Wide Camera · 0.5× · 13mm equivalent",f:2.2,e:13,a:2.2,mp:48},
+   {id:"tele4",label:"Telephoto Camera · 4× · 100mm equivalent",f:17,e:100,a:2.8,mp:48},
+   {id:"tele8",label:"Telephoto Camera · 8× optical-quality crop · 200mm equivalent",f:17,e:200,a:2.8,mp:12}
   ],
   "iPhone 18 Pro Max":[
-   {id:"main",label:"Fusion Main · 1×",f:6.8,e:24,a:1.48,mp:48},
-   {id:"main2",label:"Fusion Main · 2× crop",f:6.8,e:48,a:1.8,mp:12},
-   {id:"ultra",label:"Fusion Ultra Wide · 0.5×",f:2.2,e:13,a:2.2,mp:48},
-   {id:"tele4",label:"Fusion Telephoto · 4×",f:17,e:100,a:2.8,mp:48},
-   {id:"tele8",label:"8× optical-quality crop",f:17,e:200,a:2.8,mp:12}
+   {id:"main148",label:"Variable Aperture Main · 1× · 24mm · f/1.48",f:6.8,e:24,a:1.48,mp:48},
+   {id:"main18",label:"Variable Aperture Main · 1× · 24mm · f/1.8",f:6.8,e:24,a:1.8,mp:48},
+   {id:"main28",label:"Variable Aperture Main · 1× · 24mm · f/2.8",f:6.8,e:24,a:2.8,mp:48},
+   {id:"main40",label:"Variable Aperture Main · 1× · 24mm · f/4.0",f:6.8,e:24,a:4,mp:48},
+   {id:"main2",label:"Main Camera · 2× optical-quality crop · 48mm equivalent",f:6.8,e:48,a:1.48,mp:12},
+   {id:"ultra",label:"Ultra Wide Camera · 0.5× · 13mm equivalent",f:2.2,e:13,a:2.2,mp:48},
+   {id:"tele4",label:"Telephoto Camera · 4× · 100mm equivalent",f:17,e:100,a:2.8,mp:48},
+   {id:"tele8",label:"Telephoto Camera · 8× optical-quality crop · 200mm equivalent",f:17,e:200,a:2.8,mp:12}
   ]
  }},
  camera:{
